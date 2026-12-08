@@ -1,0 +1,9 @@
+Part Name,Stencil Value,Status,Confidence (%),Edge Recall,Gradient Similarity,Details
+Side cover-1,2,Present,78.2,0.756,0.368,"Boundary edge recall 76%, gradient match 0.37"
+Bolts_M10_5,15,Present,83.3,0.745,0.395,"Edge recall 74%, gradient match 0.39, local relief 166"
+Bolts_M10_1,19,Present,84.1,0.946,0.29,"Edge recall 95%, gradient match 0.29, local relief 130"
+Bolts_M8_4,28,Present,80.0,0.944,0.251,"Edge recall 94%, gradient match 0.25, local relief 93"
+Bolts_M8_3,29,Present,84.3,0.987,0.278,"Edge recall 99%, gradient match 0.28, local relief 101"
+Bolts_M8_2,30,Absent,41.9,0.448,0.187,"Edge recall 45%, gradient match 0.19, local relief 29"
+Bolts_M8_1,31,Absent,36.8,0.266,0.126,"Edge recall 27%, gradient match 0.13, local relief 38"
+Box,32,Present,91.6,0.848,0.588,"Boundary edge recall 85%, gradient match 0.59"
